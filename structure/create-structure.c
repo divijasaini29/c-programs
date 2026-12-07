@@ -6,11 +6,19 @@ struct studentInfo{
     float marks;
 };
 int main(){
-    struct studentInfo s1;
-    s1.marks=97.67;
-    s1.rollno=4567;
+    int n,i;
+    scanf("%d",&n);
+
+    struct studentInfo s1[n];
+    for(i=0;i<n;i++){
+    scanf("%s",&s1[i].name);
+    scanf("%d",&s1[i].rollno);
+    scanf("%f",&s1[i].marks);
+    }
+
+    for(i=0;i<n;i++){  
     strcpy(s1.name,"Amit");
-    printf("%s\n",s1.name);
-    printf("%d\n",s1.rollno);
-    printf("%f\n",s1.marks);
-}
+    printf("%s\n",s1[i].name);
+    printf("%d\n",s1[i].rollno);
+    printf("%f\n",s1[i].marks);
+}}
